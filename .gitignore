@@ -14,9 +14,7 @@ coverage.xml
 */rclone.zip
 */miniconda.sh
 
-.vscode
 */wandb
-.vscode
 
 slurm-*.out
 __pycache__
@@ -72,3 +70,4 @@ blends
 
 process_mesh
 worldgen
+node_modules
